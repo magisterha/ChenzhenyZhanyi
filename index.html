@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis de Chen Zhen y Zhang Yi</title>
+    
+    <style type="text/css">
+        /* --- Tailwind CSS Pre-compilado (Preflight & Utilitarios Usados) --- */
+        *,::before,::after{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::before,::after{--tw-content:''}html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;font-weight:inherit;line-height:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,[type='button'],[type='reset'],[type='submit']{-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type='search']{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dl,dd,h1,h2,h3,h4,h5,h6,hr,figure,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}ol,ul,menu{list-style:none;margin:0;padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}button, [role="button"]{cursor:pointer}:disabled{cursor:default}img,svg,video,canvas,audio,iframe,embed,object{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]{display:none}
+        .mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-10{margin-bottom:2.5rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.my-6{margin-top:1.5rem;margin-bottom:1.5rem}
+        .block{display:block}.h-screen{height:100vh}.w-80{width:20rem}
+        .overflow-y-auto{overflow-y:auto}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}
+        .border-b-2{border-bottom-width:2px}.border-stone-300{--tw-border-opacity:1;border-color:rgb(214 211 209 / var(--tw-border-opacity))}
+        .bg-stone-100{--tw-bg-opacity:1;background-color:rgb(245 245 244 / var(--tw-bg-opacity))}
+        .bg-stone-200{--tw-bg-opacity:1;background-color:rgb(231 229 228 / var(--tw-bg-opacity))}
+        .bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity))}
+        .p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.pb-5{padding-bottom:1.25rem}
+        .text-center{text-align:center}.text-justify{text-align:justify}
+        .text-2xl{font-size:1.5rem;line-height:2rem}.text-5xl{font-size:3rem;line-height:1}
+        .text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}
+        .font-bold{font-weight:700}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-wider{letter-spacing:0.05em}
+        .text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity))}
+        .text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity))}
+        .text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity))}
+        .text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity))}
+        .shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}
+        .shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}
+        .transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;-webkit-backdrop-filter:backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}
+        .space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}
+        .space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}
+        @media (min-width:1024px){.lg\:p-12{padding:3rem}}
+
+        /* --- Estilos Personalizados --- */
+        body{background-color:#f3f0e9;font-family:'Helvetica Neue',Arial,sans-serif;color:#4a4a4a}
+        .textum-classicum{font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif; font-size: 1.3rem; line-height: 2.2rem;}
+        .verbum{cursor:pointer;transition:background-color .2s ease-in-out, box-shadow .2s ease-in-out; border-radius: 0.25rem; padding: 0 0.1rem;}
+        .verbum:hover{background-color:#ede6d6}
+        .activus{background-color:#cbbca7!important;font-weight:700}
+        
+        /* --- ESTILOS PARA EL SELECTOR DE IDIOMA --- */
+        #language-switcher { display: flex; gap: 0.5rem; border-bottom: 1px solid #e5e7eb; padding-bottom: 1rem; }
+        .lang-btn { flex-grow: 1; padding: 0.5rem; border: 1px solid #d6d3d1; background-color: #f5f5f4; color: #57534e; border-radius: 0.375rem; cursor: pointer; font-weight: 600; transition: background-color 0.2s, color 0.2s; font-size: 0.875rem;}
+        .lang-btn:hover { background-color: #e7e5e4; }
+        .lang-btn.active-lang { background-color: #4a4a4a; color: #ffffff; border-color: #4a4a4a; }
+        
+        /* --- LAYOUT RESPONSIVO (Móvil Primero) --- */
+        .main-layout { padding: 1rem; padding-bottom: calc(45vh + 2rem); }
+        #marginalia-sinistra { position: fixed; bottom: 0; left: 0; right: 0; width: 100%; height: 45vh; z-index: 50; border-top: 2px solid #d6d3d1; box-shadow: 0 -4px 10px rgba(0,0,0,0.1); transform: translateY(0); transition: transform 0.3s ease-in-out; }
+        
+        /* --- LAYOUT PARA ORDENADOR --- */
+        @media (min-width: 1024px) {
+            .main-layout {
+                display: grid;
+                grid-template-columns: 2fr 1fr;
+                gap: 2rem;
+                padding: 2rem;
+            }
+            #marginalia-sinistra {
+                position: sticky;
+                top: 2rem;
+                bottom: auto;
+                left: auto;
+                right: auto;
+                height: calc(100vh - 4rem);
+                width: auto;
+                border-top: none;
+                box-shadow: var(--tw-shadow-xl);
+            }
+        }
+    </style>
+</head>
+<body class="bg-stone-100">
+
+    <div class="main-layout">
+        <main>
+            <header class="text-center mb-10 border-b-2 border-stone-300 pb-5">
+                <h1 id="main-title" class="text-5xl textum-classicum text-gray-800"></h1>
+                <h2 id="subtitle" class="text-2xl text-gray-600 mt-2"></h2>
+            </header>
+            
+            <div id="paragrafus-contentus" class="textum-classicum leading-relaxed text-justify bg-white p-8 lg:p-12 rounded-lg shadow-lg"></div>
+            
+            <footer class="text-center mt-6 text-sm text-gray-500">
+                <p id="footer-text"><i>Haz clic en una palabra para ver su análisis y la traducción de la frase.</i></p>
+            </footer>
+        </main>
+
+        <aside id="marginalia-sinistra" class="bg-white p-6 rounded-t-lg lg:rounded-lg overflow-y-auto">
+            <div id="language-switcher" class="mb-4">
+                <button data-lang="en" class="lang-btn">English</button>
+                <button data-lang="es" class="lang-btn active-lang">Español</button>
+                <button data-lang="zh" class="lang-btn">中文 (繁體)</button>
+            </div>
+            <div id="marginalia-contentus"></div>
+        </aside>
+    </div>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+        const titulus_originalis = "陳軫去楚之秦"; // Título del capítulo
+        const titulus_translationes = {
+            en: "Chen Zhen Leaves Chu for Qin (Zhan Guo Ce)",
+            es: "Chen Zhen deja Chu por Qin (Zhan Guo Ce)",
+            zh: "陳軫去楚之秦 (戰國策)"
+        };
+
+        const paragrafus = {
+            id: 1,
+            orationes: []
+        };
+        
+        const mainTitle = document.getElementById('main-title');
+        const paragrafusContentus = document.getElementById('paragrafus-contentus');
+        const marginaliaContentus = document.getElementById('marginalia-contentus');
+        const languageSwitcher = document.getElementById('language-switcher');
+        const subtitle = document.getElementById('subtitle');
+        const footerText = document.getElementById('footer-text');
+
+        let idiomaActivo = 'es';
+        let activumVerbum = null;
+        let activaOratio = null;
+
+        const langConfig = {
+            en: { analysisTitle: 'Syntactic Analysis', translationTitle: 'Sentence Translation & Analysis', selectWordText: 'Select a word to see its analysis.', meaningLabel: 'Meaning', footerTextContent: '<i>Click a word to see its analysis and the sentence translation.</i>', analysisKey: 'analysis_morphologicus_en', significationKey: 'en', translationKey: 'en' },
+            es: { analysisTitle: 'Análisis Sintáctico', translationTitle: 'Traducción y Análisis de la Frase', selectWordText: 'Seleccione una palabra para ver su análisis.', meaningLabel: 'Significado', footerTextContent: '<i>Haz clic en una palabra para ver su análisis y la traducción de la frase.</i>', analysisKey: 'analysis_morphologicus', significationKey: 'es', translationKey: 'es' },
+            zh: { analysisTitle: '語法分析', translationTitle: '句子翻譯與分析', selectWordText: '請選取一個單字以查看其分析。', meaningLabel: '意義', footerTextContent: '<i>點擊一個單字以查看其分析及句子翻譯。</i>', analysisKey: 'analysis_morphologicus_zh', significationKey: 'zh', translationKey: 'zh' }
+        };
+
+        function initialRender() {
+            mainTitle.textContent = titulus_originalis;
+            idiomaActivo = document.querySelector('.lang-btn.active-lang').dataset.lang || 'es';
+            subtitle.textContent = titulus_translationes[idiomaActivo];
+            populateAllData_FULL();
+            reddeParagrafum();
+            actualizaMarginalia();
+        }
+
+        function reddeParagrafum() {
+            let html = '';
+            paragrafus.orationes.forEach(oratio => {
+                let oratioHtml = oratio.textus_originalis;
+                oratio.verba.forEach(verbum => {
+                    const cleanTerminus = verbum.terminus.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
+                    const regex = new RegExp(`(${cleanTerminus})(?![^<]*?>|[^<>]*?<\\/)`, 'g');
+                    oratioHtml = oratioHtml.replace(regex, `<span class="verbum" data-verbum-id="${verbum.id_verbi}" data-oratio-id="${oratio.id_orationis}">$1</span>`);
+                });
+                html += oratioHtml + ' ';
+            });
+            paragrafusContentus.innerHTML = `<p>${html}</p>`;
+        }
+        
+        function actualizaMarginalia() {
+            let htmlContentus = '';
+            const config = langConfig[idiomaActivo];
+
+            subtitle.textContent = titulus_translationes[idiomaActivo];
+            footerText.innerHTML = config.footerTextContent;
+
+            htmlContentus += `<section id="analysis-morphologicus-section" class="mb-6"><h3 class="text-xl font-semibold text-gray-800 mb-4">${config.analysisTitle}</h3>`;
+            
+            if (activumVerbum) {
+                const analysisText = activumVerbum[config.analysisKey] || activumVerbum.analysis_morphologicus;
+                const meaningText = activumVerbum.significationes[config.significationKey];
+                
+                htmlContentus += `
+                    <h4 class="text-2xl textum-classicum text-gray-800 mb-4">${activumVerbum.terminus}</h4>
+                    <div class="space-y-4">
+                        <div>
+                            <p class="text-gray-700 mt-1">${analysisText}</p>
+                            <p class="text-gray-700 mt-1"><strong>${config.meaningLabel}:</strong> ${meaningText}</p>
+                        </div>
+                    </div>`;
+            } else {
+                htmlContentus += `<div class="p-4 bg-stone-200 rounded-md text-gray-600"><p>${config.selectWordText}</p></div>`;
+            }
+            htmlContentus += `</section>`;
+
+            if (activaOratio) {
+                const translationText = activaOratio.translationes[config.translationKey];
+                
+                htmlContentus += `
+                    <hr class="border-stone-300 my-6">
+                    <section id="analysis-orationis-section">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">${config.translationTitle}</h3>
+                        <div class="space-y-3">
+                            <p class="text-gray-800 textum-classicum bg-stone-200 p-3 rounded-md">${activaOratio.textus_originalis}</p>
+                            <div class="text-gray-700 mt-2">${translationText}</div>
+                        </div>
+                    </section>`;
+            }
+            
+            marginaliaContentus.innerHTML = htmlContentus;
+        }
+
+        paragrafusContentus.addEventListener('click', (e) => {
+            const verbumTarget = e.target.closest('.verbum');
+            if (!verbumTarget) {
+                if (!e.target.closest('#marginalia-sinistra')) {
+                    document.querySelectorAll('.activus').forEach(el => el.classList.remove('activus'));
+                    activumVerbum = null;
+                    activaOratio = null;
+                    actualizaMarginalia();
+                }
+                return;
+            }
+
+            const isAlreadyActive = verbumTarget.classList.contains('activus');
+            document.querySelectorAll('.activus').forEach(el => el.classList.remove('activus'));
+            if (isAlreadyActive) {
+                activumVerbum = null;
+                activaOratio = null;
+                actualizaMarginalia();
+                return;
+            }
+
+            const verbumId = verbumTarget.dataset.verbumId;
+            const oratioId = verbumTarget.dataset.oratioId;
+            activaOratio = paragrafus.orationes.find(o => o.id_orationis === oratioId);
+            if (activaOratio) {
+                activumVerbum = activaOratio.verba.find(v => v.id_verbi === verbumId);
+            }
+            verbumTarget.classList.add('activus');
+            actualizaMarginalia();
+        });
+
+        languageSwitcher.addEventListener('click', (e) => {
+            const targetBtn = e.target.closest('.lang-btn');
+            if (!targetBtn) return;
+            
+            const newLang = targetBtn.dataset.lang;
+            if (newLang === idiomaActivo) return;
+            
+            idiomaActivo = newLang;
+            
+            languageSwitcher.querySelector('.active-lang').classList.remove('active-lang');
+            targetBtn.classList.add('active-lang');
+            
+            actualizaMarginalia();
+        });
+
+        function populateAllData_FULL() {
+            paragrafus.orationes = [
+                {
+                    id_orationis: 'o1',
+                    textus_originalis: "陳軫去楚之秦。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Chen Zhen left Chu and went to Qin.<br><br><strong>Analysis:</strong> The narrative opens by stating the central event: a high-profile minister, Chen Zhen, has switched his allegiance from the state of Chu to its rival, Qin.",
+                        es: "<strong>Traducción:</strong> Chen Zhen dejó Chu y fue a Qin.<br><br><strong>Análisis:</strong> La narración comienza declarando el evento central: un ministro de alto perfil, Chen Zhen, ha cambiado su lealtad del estado de Chu a su rival, Qin.",
+                        zh: "<strong>翻譯:</strong> 陳軫離開楚國，前往秦國。<br><br><strong>分析:</strong> 敘事開頭便陳述了核心事件：一位備受矚目的臣子陳軫，將其效忠的對象從楚國轉向了其敵國秦國。"
+                    },
+                    verba: [
+                        { id_verbi: 'v1_1', terminus: '陳軫', analysis_morphologicus: 'Nombre Propio, Sujeto', analysis_morphologicus_en: 'Proper Noun, Subject', analysis_morphologicus_zh: '專有名詞，主語', significationes: { es: 'Chen Zhen', en: 'Chen Zhen', zh: '陳軫' } },
+                        { id_verbi: 'v1_2', terminus: '去楚', analysis_morphologicus: 'Verbo + Objeto', analysis_morphologicus_en: 'Verb + Object', analysis_morphologicus_zh: '動賓結構', significationes: { es: 'dejar Chu', en: 'left Chu', zh: '離開楚國' } },
+                        { id_verbi: 'v1_3', terminus: '之秦', analysis_morphologicus: 'Verbo + Objeto', analysis_morphologicus_en: 'Verb + Object', analysis_morphologicus_zh: '動賓結構', significationes: { es: 'ir a Qin', en: 'went to Qin', zh: '前往秦國' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o2',
+                    textus_originalis: "張儀謂秦王曰：「陳軫為王臣，常以國情輸楚。儀不能與從事，願王逐之。即復之楚，願王殺之。」",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Zhang Yi said to the King of Qin: 'While Chen Zhen serves as your minister, he constantly leaks our state's secrets to Chu. I cannot work with him. I hope you will expel him. If he returns to Chu, I hope you will have him killed.'<br><br><strong>Analysis:</strong> The chief minister, Zhang Yi, sees the newcomer Chen Zhen as a threat. He accuses him of espionage and gives the king an ultimatum: expel Chen Zhen, and if he indeed flees to the enemy, have him assassinated as proof of his guilt.",
+                        es: "<strong>Traducción:</strong> Zhang Yi dijo al Rey de Qin: 'Mientras Chen Zhen sirve como vuestro ministro, constantemente filtra los secretos de nuestro estado a Chu. No puedo trabajar con él. Espero que lo expulsen. Si regresa a Chu, espero que ordenen que lo maten.'<br><br><strong>Análisis:</strong> El primer ministro, Zhang Yi, ve al recién llegado Chen Zhen como una amenaza. Lo acusa de espionaje y le da un ultimátum al rey: expulsar a Chen Zhen, y si de hecho huye hacia el enemigo, ordenar su asesinato como prueba de su culpabilidad.",
+                        zh: "<strong>翻譯:</strong> 張儀對秦王說：「陳軫作為大王的臣子，卻常常把國家的機密洩漏給楚國。我無法與他共事，希望大王能驅逐他。如果他真的回到楚國，希望大王能派人殺了他。」<br><br><strong>分析:</strong> 秦國的重臣張儀視新來的陳軫為威脅。他指控陳軫從事間諜活動，並向秦王提出最後通牒：驅逐陳軫，如果他真的逃往敵國，就派人刺殺他以證其罪。"
+                    },
+                    verba: [
+                        { id_verbi: 'v2_1', terminus: '常以國情輸楚', analysis_morphologicus: 'Adverbio + Verbo + Objeto', analysis_morphologicus_en: 'Adverb + Verb + Object', analysis_morphologicus_zh: '副詞 + 動詞 + 賓語', significationes: { es: 'constantemente filtra secretos de estado a Chu', en: 'constantly leaks state secrets to Chu', zh: '常常把國家機密洩漏給楚國' } },
+                        { id_verbi: 'v2_2', terminus: '不能與從事', analysis_morphologicus: 'Negación + Verbo', analysis_morphologicus_en: 'Negation + Verb', analysis_morphologicus_zh: '否定 + 動詞', significationes: { es: 'no puedo trabajar con (él)', en: 'I cannot work with (him)', zh: '無法與他共事' } },
+                        { id_verbi: 'v2_3', terminus: '願王逐之', analysis_morphologicus: 'Verbo + Sujeto + Verbo + Objeto', analysis_morphologicus_en: 'Verb + Subject + Verb + Object', analysis_morphologicus_zh: '動詞 + 主語 + 動詞 + 賓語', significationes: { es: 'deseo que el Rey lo expulse', en: 'I hope the King expels him', zh: '希望大王驅逐他' } },
+                        { id_verbi: 'v2_4', terminus: '即復之楚', analysis_morphologicus: 'Conjunción + Verbo', analysis_morphologicus_en: 'Conjunction + Verb', analysis_morphologicus_zh: '連詞 + 動詞', significationes: { es: 'si regresa a Chu', en: 'if he returns to Chu', zh: '如果他回到楚國' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o3',
+                    textus_originalis: "王曰：「軫安敢之楚也。」",
+                    translationes: {
+                        en: "<strong>Translation:</strong> The King said: 'How would Zhen dare to go to Chu?'<br><br><strong>Analysis:</strong> The King expresses skepticism. He finds it hard to believe that Chen Zhen, if truly a spy, would be so foolish as to return to Chu immediately after being expelled, knowing it would confirm his guilt.",
+                        es: "<strong>Traducción:</strong> El Rey dijo: '¿Cómo se atrevería Zhen a ir a Chu?'<br><br><strong>Análisis:</strong> El Rey expresa escepticismo. Le resulta difícil creer que Chen Zhen, si fuera realmente un espía, sería tan necio como para regresar a Chu inmediatamente después de ser expulsado, sabiendo que confirmaría su culpabilidad.",
+                        zh: "<strong>翻譯:</strong> 秦王說：「陳軫怎麼敢回楚國呢？」<br><br><strong>分析:</strong> 秦王表示懷疑。他不相信如果陳軫真是間諜，會愚蠢到被驅逐後立即返回楚國，因為這無疑會坐實他的罪名。"
+                    },
+                    verba: [
+                        { id_verbi: 'v3_1', terminus: '安敢', analysis_morphologicus: 'Interrogativo + Verbo Auxiliar', analysis_morphologicus_en: 'Interrogative + Auxiliary Verb', analysis_morphologicus_zh: '疑問詞 + 助動詞', significationes: { es: 'cómo se atrevería', en: 'how would (he) dare', zh: '怎麼敢' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o4',
+                    textus_originalis: "王召陳軫告之曰：「吾能聽子言，子欲何之？請為子車約。」",
+                    translationes: {
+                        en: "<strong>Translation:</strong> The King summoned Chen Zhen and told him: 'I am inclined to listen to you. Where do you wish to go? Allow me to prepare your chariots for you.'<br><br><strong>Analysis:</strong> The King, influenced by Zhang Yi but still uncertain, gives Chen Zhen a chance to speak. His offer to prepare chariots is a polite way of saying 'I am letting you go, now tell me your destination.'",
+                        es: "<strong>Traducción:</strong> El Rey convocó a Chen Zhen y le dijo: 'Estoy inclinado a escucharte. ¿A dónde deseas ir? Permíteme preparar tus carros para ti.'<br><br><strong>Análisis:</strong> El Rey, influenciado por Zhang Yi pero aún indeciso, le da a Chen Zhen la oportunidad de hablar. Su oferta de preparar los carros es una forma educada de decir 'Te dejo ir, ahora dime tu destino.'",
+                        zh: "<strong>翻譯:</strong> 秦王召見陳軫並告訴他說：「我能夠聽從你的話，你想要去哪裡？請讓寡人為你準備車馬。」<br><br><strong>分析:</strong> 秦王雖然受到張儀的影響但仍存有疑慮，因此給了陳軫一個說明的機會。他主動提出準備車馬，這是一種客氣的說法，意即「我讓你離開，現在告訴我你的目的地。」"
+                    },
+                    verba: [
+                        { id_verbi: 'v4_1', terminus: '吾能聽子言', analysis_morphologicus: 'Frase (S-V-O)', analysis_morphologicus_en: 'Phrase (S-V-O)', analysis_morphologicus_zh: '主謂賓短語', significationes: { es: 'puedo escuchar tus palabras', en: 'I can listen to your words', zh: '我能聽你的話' } },
+                        { id_verbi: 'v4_2', terminus: '子欲何之', analysis_morphologicus: 'Pregunta (S-V-O)', analysis_morphologicus_en: 'Question (S-V-O)', analysis_morphologicus_zh: '問句 (主謂賓)', significationes: { es: '¿a dónde deseas ir?', en: 'where do you wish to go?', zh: '你想要去哪裡？' } },
+                        { id_verbi: 'v4_3', terminus: '請為子車約', analysis_morphologicus: 'Frase de cortesía', analysis_morphologicus_en: 'Polite phrase', analysis_morphologicus_zh: '敬語短語', significationes: { es: 'por favor, déjame preparar los carros para ti', en: 'please let me prepare the chariots for you', zh: '請讓我為你準備車馬' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o5',
+                    textus_originalis: "對曰：「臣願之楚。」",
+                    translationes: {
+                        en: "<strong>Translation:</strong> He replied: 'I wish to go to Chu.'<br><br><strong>Analysis:</strong> Chen Zhen's reply is shocking and seems to confirm Zhang Yi's accusation. He chooses to go to the very place he is accused of serving, setting up a paradoxical defense.",
+                        es: "<strong>Traducción:</strong> Él respondió: 'Deseo ir a Chu.'<br><br><strong>Análisis:</strong> La respuesta de Chen Zhen es sorprendente y parece confirmar la acusación de Zhang Yi. Elige ir al mismo lugar al que se le acusa de servir, preparando así una defensa paradójica.",
+                        zh: "<strong>翻譯:</strong> 陳軫回答說：「臣希望能去楚國。」<br><br><strong>分析:</strong> 陳軫的回答令人震驚，似乎證實了張儀的指控。他選擇前往那個被指控他效忠的地方，從而佈下一個充滿悖論的辯護局。"
+                    },
+                    verba: [
+                        { id_verbi: 'v5_1', terminus: '臣願之楚', analysis_morphologicus: 'Sujeto + Verbo + Verbo + Objeto', analysis_morphologicus_en: 'Subject + Verb + Verb + Object', analysis_morphologicus_zh: '主語 + 動詞 + 動詞 + 賓語', significationes: { es: 'yo deseo ir a Chu', en: 'I wish to go to Chu', zh: '臣希望能去楚國' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o6',
+                    textus_originalis: "王曰：「儀以子為之楚，吾又自知子之楚。子非楚，且安之也！」",
+                    translationes: {
+                        en: "<strong>Translation:</strong> The King said: 'Zhang Yi suspected you would go to Chu, and I myself knew you would go to Chu. If not to Chu, where else would you go!'<br><br><strong>Analysis:</strong> The King's suspicion is now fully aroused. He interprets Chen Zhen's choice not as a paradox, but as a straightforward admission of guilt. His final question is rhetorical, implying there is no other logical destination for a traitor.",
+                        es: "<strong>Traducción:</strong> El Rey dijo: 'Zhang Yi sospechaba que irías a Chu, y yo mismo sabía que irías a Chu. Si no es a Chu, ¡a dónde más irías!'<br><br><strong>Análisis:</strong> La sospecha del Rey ahora está completamente despierta. Interpreta la elección de Chen Zhen no como una paradoja, sino como una admisión directa de culpabilidad. Su pregunta final es retórica, implicando que no hay otro destino lógico para un traidor.",
+                        zh: "<strong>翻譯:</strong> 秦王說：「張儀認為你會去楚國，我自己也料到你會去楚國。你若不去楚國，還能去哪裡呢！」<br><br><strong>分析:</strong> 秦王的疑心完全被激起。他將陳軫的選擇解讀為直接承認罪行，而非一個悖論。他的最後一問是反問，暗示對於一個叛徒來說，沒有其他合乎邏輯的目的地。"
+                    },
+                    verba: [
+                        { id_verbi: 'v6_1', terminus: '儀以子為之楚', analysis_morphologicus: 'Cláusula (S-V-O)', analysis_morphologicus_en: 'Clause (S-V-O)', analysis_morphologicus_zh: '主謂賓結構', significationes: { es: 'Yi te consideraba (alguien que) iría a Chu', en: 'Yi took you to be (one who would) go to Chu', zh: '張儀認為你會去楚國' } },
+                        { id_verbi: 'v6_2', terminus: '非楚，且安之也', analysis_morphologicus: 'Pregunta retórica', analysis_morphologicus_en: 'Rhetorical question', analysis_morphologicus_zh: '反問句', significationes: { es: 'si no es a Chu, ¿entonces a dónde ir?', en: 'if not Chu, then where to go?', zh: '若不去楚國，還能去哪裡呢' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o7',
+                    textus_originalis: "軫曰：「臣出，必故之楚，以順王與儀之策，而明臣之楚與不也。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Zhen said: 'When I leave, I must deliberately go to Chu, in order to follow your and Zhang Yi's plan, and to clarify whether I am for Chu or not.'<br><br><strong>Analysis:</strong> Chen Zhen begins his clever defense. He claims that going to Chu is the only way to prove his innocence. It's a counter-intuitive argument: by doing exactly what a guilty person would do, he can demonstrate his loyalty.",
+                        es: "<strong>Traducción:</strong> Zhen dijo: 'Cuando me vaya, debo ir deliberadamente a Chu, para seguir vuestro plan y el de Zhang Yi, y para aclarar si estoy a favor de Chu o no.'<br><br><strong>Análisis:</strong> Chen Zhen comienza su ingeniosa defensa. Afirma que ir a Chu es la única manera de demostrar su inocencia. Es un argumento contraintuitivo: al hacer exactamente lo que haría una persona culpable, puede demostrar su lealtad.",
+                        zh: "<strong>翻譯:</strong> 陳軫說：「臣離開後，必定要故意前往楚國，這樣才能順了您和張儀的計策，也才能證明我到底是不是真的心向楚國。」<br><br><strong>分析:</strong> 陳軫展開了他巧妙的辯護。他聲稱前往楚國是證明自己清白的唯一途徑。這是一個反直覺的論點：透過做一個有罪之人才會做的事，他反而能證明自己的忠誠。"
+                    },
+                    verba: [
+                        { id_verbi: 'v7_1', terminus: '必故之楚', analysis_morphologicus: 'Adverbio + Verbo + Objeto', analysis_morphologicus_en: 'Adverb + Verb + Object', analysis_morphologicus_zh: '副詞 + 動詞 + 賓語', significationes: { es: 'debe ir deliberadamente a Chu', en: 'must deliberately go to Chu', zh: '必定要故意前往楚國' } },
+                        { id_verbi: 'v7_2', terminus: '以順王與儀之策', analysis_morphologicus: 'Cláusula de propósito', analysis_morphologicus_en: 'Purpose clause', analysis_morphologicus_zh: '目的分句', significationes: { es: 'para seguir el plan del Rey y de Yi', en: 'to follow the plan of the King and Yi', zh: '以此順了您和張儀的計策' } },
+                        { id_verbi: 'v7_3', terminus: '而明臣之楚與不也', analysis_morphologicus: 'Cláusula de propósito', analysis_morphologicus_en: 'Purpose clause', analysis_morphologicus_zh: '目的分句', significationes: { es: 'y para aclarar si soy (pro) Chu o no', en: 'and to clarify whether I am (for) Chu or not', zh: '並證明我是否心向楚國' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o8',
+                    textus_originalis: "楚人有兩妻者，人挑其長者，詈之；挑其少者，少者許之。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> There was a man of Chu who had two wives. Someone flirted with the elder one, and she cursed him; he flirted with the younger one, and the younger one consented.<br><br><strong>Analysis:</strong> Chen Zhen introduces a parable to explain his reasoning. The parable sets up a contrast between two figures: one who is outwardly harsh but loyal (the elder wife) and one who is outwardly compliant but disloyal (the younger wife).",
+                        es: "<strong>Traducción:</strong> Había un hombre de Chu que tenía dos esposas. Alguien coqueteó con la mayor, y ella lo maldijo; coqueteó con la menor, y la menor consintió.<br><br><strong>Análisis:</strong> Chen Zhen introduce una parábola para explicar su razonamiento. La parábola establece un contraste entre dos figuras: una que es exteriormente dura pero leal (la esposa mayor) y otra que es exteriormente complaciente pero desleal (la esposa menor).",
+                        zh: "<strong>翻譯:</strong> 楚國有個擁用兩位妻子的人。有旁人去挑逗他的大老婆，大老婆就辱罵那人；去挑逗他的小老婆，小老婆卻默許了。<br><br><strong>分析:</strong> 陳軫引入一個寓言來解釋他的邏輯。這個寓言塑造了兩個對比鮮明的人物：一個是外表嚴厲但忠誠的（大老婆），另一個是外表順從但不忠的（小老婆）。"
+                    },
+                    verba: [
+                        { id_verbi: 'v8_1', terminus: '楚人有兩妻者', analysis_morphologicus: 'Sujeto', analysis_morphologicus_en: 'Subject', analysis_morphologicus_zh: '主語', significationes: { es: 'un hombre de Chu que tenía dos esposas', en: 'a man of Chu who had two wives', zh: '楚國一個有兩位妻子的人' } },
+                        { id_verbi: 'v8_2', terminus: '人挑其長者', analysis_morphologicus: 'Cláusula (S-V-O)', analysis_morphologicus_en: 'Clause (S-V-O)', analysis_morphologicus_zh: '主謂賓結構', significationes: { es: 'una persona coqueteó con la mayor', en: 'a person flirted with the elder one', zh: '有人挑逗他的大老婆' } },
+                        { id_verbi: 'v8_3', terminus: '詈之', analysis_morphologicus: 'Verbo + Objeto', analysis_morphologicus_en: 'Verb + Object', analysis_morphologicus_zh: '動賓結構', significationes: { es: 'lo maldijo', en: 'cursed him', zh: '辱罵他' } },
+                        { id_verbi: 'v8_4', terminus: '少者許之', analysis_morphologicus: 'Cláusula (S-V-O)', analysis_morphologicus_en: 'Clause (S-V-O)', analysis_morphologicus_zh: '主謂賓結構', significationes: { es: 'la menor consintió', en: 'the younger one consented', zh: '小老婆卻默許了' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o9',
+                    textus_originalis: "居無幾何，有兩妻者死。客謂挑者曰：『汝取長者乎？少者乎？』",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Not long after, the man with two wives died. A bystander asked the flirt: 'Will you take the elder or the younger one?'<br><br><strong>Analysis:</strong> The parable continues. The husband's death creates a situation where the flirt must choose which of the women he actually wants for his own wife, forcing a judgment based on their true character.",
+                        es: "<strong>Traducción:</strong> No mucho después, el hombre con dos esposas murió. Un transeúnte le preguntó al galán: '¿Tomarás a la mayor o a la menor?'<br><br><strong>Análisis:</strong> La parábola continúa. La muerte del esposo crea una situación en la que el galán debe elegir a cuál de las mujeres quiere realmente como esposa, forzando un juicio basado en su verdadero carácter.",
+                        zh: "<strong>翻譯:</strong> 過了沒多久，那個有兩位妻子的人死了。有個客人問那個挑逗者說：『你要娶大老婆呢？還是小老婆？』<br><br><strong>分析:</strong> 寓言繼續發展。丈夫的死創造了一個情境，那個挑逗者必須選擇他真正想娶哪位女子為妻，這迫使他必須根據她們真實的品性做出判斷。"
+                    },
+                    verba: [
+                        { id_verbi: 'v9_1', terminus: '居無幾何', analysis_morphologicus: 'Frase temporal', analysis_morphologicus_en: 'Temporal phrase', analysis_morphologicus_zh: '時間短語', significationes: { es: 'no mucho después', en: 'not long after', zh: '過了沒多久' } },
+                        { id_verbi: 'v9_2', terminus: '客謂挑者曰', analysis_morphologicus: 'Sujeto + Verbo + Objeto + Verbo', analysis_morphologicus_en: 'Subject + Verb + Object + Verb', analysis_morphologicus_zh: '主語 + 動詞 + 賓語 + 動詞', significationes: { es: 'un invitado dijo al galán', en: 'a guest said to the flirt', zh: '有個客人問那個挑逗者說' } },
+                        { id_verbi: 'v9_3', terminus: '汝取長者乎？少者乎？', analysis_morphologicus: 'Pregunta', analysis_morphologicus_en: 'Question', analysis_morphologicus_zh: '問句', significationes: { es: '¿tomas a la mayor o a la menor?', en: 'will you take the elder or the younger?', zh: '你要娶大老婆呢？還是小老婆？' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o10',
+                    textus_originalis: "『取長者。』客曰：『長者詈汝，少者和汝，汝何為取長者？』",
+                    translationes: {
+                        en: "<strong>Translation:</strong> 'I'll take the elder one.' The bystander said: 'The elder one cursed you while the younger one was agreeable to you. Why would you take the elder one?'<br><br><strong>Analysis:</strong> The flirt's choice is counter-intuitive, just like Chen Zhen's own stated plan to go to Chu. The bystander voices the logical question, setting up the punchline of the parable.",
+                        es: "<strong>Traducción:</strong> 'Tomaré a la mayor.' El transeúnte dijo: 'La mayor te maldijo mientras que la menor fue complaciente contigo. ¿Por qué tomas a la mayor?'<br><br><strong>Análisis:</strong> La elección del galán es contraintuitiva, al igual que el plan declarado de Chen Zhen de ir a Chu. El transeúnte expresa la pregunta lógica, preparando el remate de la parábola.",
+                        zh: "<strong>翻譯:</strong> 『我要娶大老婆。』客人說：『大老婆辱罵你，小老婆對你很和順，你為什麼要娶大老婆呢？』<br><br><strong>分析:</strong> 挑逗者的選擇是反直覺的，正如陳軫聲稱要去楚國的計劃一樣。客人問出了合乎邏輯的問題，為寓言的點睛之筆做好了鋪墊。"
+                    },
+                    verba: [
+                        { id_verbi: 'v10_1', terminus: '長者詈汝', analysis_morphologicus: 'Sujeto + Verbo + Objeto', analysis_morphologicus_en: 'Subject + Verb + Object', analysis_morphologicus_zh: '主謂賓結構', significationes: { es: 'la mayor te maldijo', en: 'the elder cursed you', zh: '大老婆辱罵你' } },
+                        { id_verbi: 'v10_2', terminus: '少者和汝', analysis_morphologicus: 'Sujeto + Verbo + Objeto', analysis_morphologicus_en: 'Subject + Verb + Object', analysis_morphologicus_zh: '主謂賓結構', significationes: { es: 'la menor fue complaciente contigo', en: 'the younger was agreeable to you', zh: '小老婆對你和順' } },
+                        { id_verbi: 'v10_3', terminus: '汝何為取長者？', analysis_morphologicus: 'Pregunta', analysis_morphologicus_en: 'Question', analysis_morphologicus_zh: '問句', significationes: { es: '¿por qué tomas a la mayor?', en: 'why do you take the elder?', zh: '你為什麼要娶大老婆？' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o11',
+                    textus_originalis: "曰：『居彼人之所，則欲其許我也。今為我妻，則欲其為我詈人也。』",
+                    translationes: {
+                        en: "<strong>Translation:</strong> He replied: 'When I was at that other man's house, I wanted her to consent to me. Now that she would be my own wife, I would want her to curse other men for me.'<br><br><strong>Analysis:</strong> This is the moral of the parable. Loyalty is relative. A trait that is undesirable in another's wife (being unapproachable) is highly desirable in one's own wife (being faithful). The flirt chooses the woman who demonstrated loyalty to her own husband.",
+                        es: "<strong>Traducción:</strong> Él respondió: 'Cuando estaba en casa de ese otro hombre, quería que ella consintiera. Ahora que sería mi propia esposa, querría que ella maldijera a otros hombres por mí.'<br><br><strong>Análisis:</strong> Esta es la moraleja de la parábola. La lealtad es relativa. Un rasgo que no es deseable en la esposa de otro (ser inaccesible) es muy deseable en la propia esposa (ser fiel). El galán elige a la mujer que demostró lealtad a su propio marido.",
+                        zh: "<strong>翻譯:</strong> 回答說：『當她還是別人的妻子時，我當然希望她能默許我。但現在她要成為我的妻子，我當然希望她能為我辱罵別的男人。』<br><br><strong>分析:</strong> 這就是寓言的寓意。忠誠是相對的。在別人的妻子身上不受歡迎的特質（難以親近），在自己的妻子身上卻是非常可取的（忠貞不渝）。那個挑逗者選擇了那位對自己丈夫表現出忠誠的女人。"
+                    },
+                    verba: [
+                        { id_verbi: 'v11_1', terminus: '居彼人之所', analysis_morphologicus: 'Frase adverbial (Lugar/Tiempo)', analysis_morphologicus_en: 'Adverbial phrase (Place/Time)', analysis_morphologicus_zh: '狀語短語 (地點/時間)', significationes: { es: 'cuando estaba en casa de esa persona', en: 'when I was at that person\'s place', zh: '當她還是別人的妻子時' } },
+                        { id_verbi: 'v11_2', terminus: '欲其許我也', analysis_morphologicus: 'Cláusula (S-V-O)', analysis_morphologicus_en: 'Clause (S-V-O)', analysis_morphologicus_zh: '主謂賓結構', significationes: { es: 'deseaba que ella me consintiera', en: 'I wanted her to consent to me', zh: '我希望她能默許我' } },
+                        { id_verbi: 'v11_3', terminus: '今為我妻', analysis_morphologicus: 'Frase adverbial', analysis_morphologicus_en: 'Adverbial phrase', analysis_morphologicus_zh: '狀語短語', significationes: { es: 'ahora, siendo mi esposa', en: 'now, being my wife', zh: '現在她要成為我的妻子' } },
+                        { id_verbi: 'v11_4', terminus: '欲其為我詈人也', analysis_morphologicus: 'Cláusula (S-V-O)', analysis_morphologicus_en: 'Clause (S-V-O)', analysis_morphologicus_zh: '主謂賓結構', significationes: { es: 'deseo que por mí maldiga a otros', en: 'I want her to curse others for me', zh: '我希望她能為我辱罵別人' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o12',
+                    textus_originalis: "今楚王明主也，而昭陽賢相也。軫為人臣，而常以國輸楚王，王必不留臣，昭陽將不與臣從事矣。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Now, the King of Chu is an enlightened ruler, and Zhao Yang is a wise minister. If I, as a minister of another state, were to constantly leak secrets to the King of Chu, the King of Qin would surely not keep me, and Zhao Yang would not work with me.<br><br><strong>Analysis:</strong> Chen Zhen applies the parable's logic to his own situation. He argues that the wise rulers of Chu would not trust or employ a minister known to be disloyal to his previous master. A traitor is only useful while he belongs to the enemy; once he defects, he is worthless.",
+                        es: "<strong>Traducción:</strong> Ahora bien, el Rey de Chu es un gobernante ilustrado, y Zhao Yang es un ministro sabio. Si yo, como ministro de otro estado, filtrara constantemente secretos al Rey de Chu, el Rey de Qin seguramente no me mantendría, y Zhao Yang no trabajaría conmigo.<br><br><strong>Análisis:</strong> Chen Zhen aplica la lógica de la parábola a su propia situación. Argumenta que los sabios gobernantes de Chu no confiarían ni emplearían a un ministro conocido por ser desleal a su anterior señor. Un traidor solo es útil mientras pertenece al enemigo; una vez que deserta, no vale nada.",
+                        zh: "<strong>翻譯:</strong> 現在的楚王是位英明的君主，而昭陽是位賢能的相國。如果我陳軫作為別國的臣子，卻時常將國家機密洩漏給楚王，那麼秦王您必定不會留我，而昭陽也絕不會與我共事。<br><br><strong>分析:</strong> 陳軫將寓言的邏輯應用到自身情況。他論證說，楚國的明君賢相絕不會信任或任用一個以不忠於前主而聞名的臣子。一個叛徒只有當他還屬於敵方陣營時才有利用價值；一旦他叛逃過來，就一文不值了。"
+                    },
+                    verba: [
+                        { id_verbi: 'v12_1', terminus: '楚王明主也', analysis_morphologicus: 'Sujeto + Predicado Nominal', analysis_morphologicus_en: 'Subject + Nominal Predicate', analysis_morphologicus_zh: '主語 + 名詞謂語', significationes: { es: 'El Rey de Chu es un gobernante ilustrado', en: 'The King of Chu is an enlightened ruler', zh: '楚王是位英明的君主' } },
+                        { id_verbi: 'v12_2', terminus: '昭陽賢相也', analysis_morphologicus: 'Sujeto + Predicado Nominal', analysis_morphologicus_en: 'Subject + Nominal Predicate', analysis_morphologicus_zh: '主語 + 名詞謂語', significationes: { es: 'Zhao Yang es un ministro sabio', en: 'Zhao Yang is a wise minister', zh: '昭陽是位賢能的相國' } },
+                        { id_verbi: 'v12_3', terminus: '王必不留臣', analysis_morphologicus: 'Sujeto + Adverbio + Verbo + Objeto', analysis_morphologicus_en: 'Subject + Adverb + Verb + Object', analysis_morphologicus_zh: '主語 + 副詞 + 動詞 + 賓語', significationes: { es: 'el Rey ciertamente no me retendría', en: 'the King would surely not keep me', zh: '王您必定不會留我' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o13',
+                    textus_originalis: "以此明臣之楚與不。」",
+                    translationes: {
+                        en: "<strong>Translation:</strong> 'By this, it will become clear whether I am for Chu or not.'<br><br><strong>Analysis:</strong> Chen Zhen concludes his explanation to the King. If he goes to Chu and they reject him (as he predicts they will), it will prove that he was never their spy in the first place, thus clearing his name back in Qin.",
+                        es: "<strong>Traducción:</strong> 'Con esto, quedará claro si estoy a favor de Chu o no.'<br><br><strong>Análisis:</strong> Chen Zhen concluye su explicación al Rey. Si va a Chu y lo rechazan (como predice que lo harán), demostrará que nunca fue su espía, limpiando así su nombre en Qin.",
+                        zh: "<strong>翻譯:</strong> 「藉由這點，就能證明我到底是不是真的心向楚國了。」<br><br><strong>分析:</strong> 陳軫結束了他對秦王的解釋。如果他去了楚國並如他所預料的那樣被拒絕，那就證明他從一開始就不是楚國的間諜，從而洗清了他在秦國的嫌疑。"
+                    },
+                    verba: [
+                        { id_verbi: 'v13_1', terminus: '以此明', analysis_morphologicus: 'Preposición + Verbo', analysis_morphologicus_en: 'Preposition + Verb', analysis_morphologicus_zh: '介詞 + 動詞', significationes: { es: 'con esto aclarar', en: 'by this, clarify', zh: '藉此證明' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o14',
+                    textus_originalis: "軫出，長官儀入，問王曰：「陳軫果安之？」",
+                    translationes: {
+                        en: "<strong>Translation:</strong> After Zhen left, Zhang Yi entered and asked the King: 'So, where did Chen Zhen go after all?'<br><br><strong>Analysis:</strong> The narrative frame returns. The conversation between the King and Chen Zhen has finished. Zhang Yi, eager to hear the result of his scheme, immediately asks for confirmation of Chen Zhen's destination.",
+                        es: "<strong>Traducción:</strong> Después de que Zhen se fue, Zhang Yi entró y le preguntó al Rey: 'Entonces, ¿a dónde fue Chen Zhen al final?'<br><br><strong>Análisis:</strong> El marco narrativo regresa. La conversación entre el Rey y Chen Zhen ha terminado. Zhang Yi, ansioso por conocer el resultado de su plan, pide inmediatamente la confirmación del destino de Chen Zhen.",
+                        zh: "<strong>翻譯:</strong> 陳軫出去後，張儀進來問秦王說：「陳軫到底去哪兒了？」<br><br><strong>分析:</strong> 敘事框架回到當前。秦王與陳軫的對話已經結束。張儀急於想知道自己計策的結果，立刻追問陳軫的去向。"
+                    },
+                    verba: [
+                        { id_verbi: 'v14_1', terminus: '軫出', analysis_morphologicus: 'Sujeto + Verbo', analysis_morphologicus_en: 'Subject + Verb', analysis_morphologicus_zh: '主語 + 動詞', significationes: { es: 'Zhen salió', en: 'Zhen left', zh: '陳軫出去了' } },
+                        { id_verbi: 'v14_2', terminus: '長官儀入', analysis_morphologicus: 'Sujeto + Verbo', analysis_morphologicus_en: 'Subject + Verb', analysis_morphologicus_zh: '主語 + 動詞', significationes: { es: 'el oficial Yi entró', en: 'the officer Yi entered', zh: '張儀進來' } },
+                        { id_verbi: 'v14_3', terminus: '果安之', analysis_morphologicus: 'Adverbio + Interrogativo + Verbo', analysis_morphologicus_en: 'Adverb + Interrogative + Verb', analysis_morphologicus_zh: '副詞 + 疑問詞 + 動詞', significationes: { es: '¿a dónde fue finalmente?', en: 'where did he go after all?', zh: '到底去哪兒了？' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o15',
+                    textus_originalis: "王曰：「夫軫天下之辯士也，孰視寡人曰：『軫必之楚。』寡人遂無奈何也。」",
+                    translationes: {
+                        en: "<strong>Translation:</strong> The King said: 'That Zhen is truly a master debater of our time! He looked me right in the eye and said, \"I will definitely go to Chu.\" And so I was left with nothing to say.'<br><br><strong>Analysis:</strong> The King begins his report to Zhang Yi, expressing his immense admiration for Chen Zhen's rhetorical skill and confidence. He admits that Chen Zhen's bold declaration left him speechless.",
+                        es: "<strong>Traducción:</strong> El Rey dijo: '¡Ese Zhen es verdaderamente un maestro del debate de nuestro tiempo! Me miró directamente a los ojos y dijo: \"Definitivamente iré a Chu.\" Y así me quedé sin nada que decir.'<br><br><strong>Análisis:</strong> El Rey comienza su informe a Zhang Yi, expresando su inmensa admiración por la habilidad retórica y la confianza de Chen Zhen. Admite que la audaz declaración de Chen Zhen lo dejó sin palabras.",
+                        zh: "<strong>翻譯:</strong> 秦王說：「陳軫真是天下的辯士啊！他直視著寡人說：『我一定要去楚國。』寡人竟然對他無可奈何。」<br><br><strong>分析:</strong> 秦王開始向張儀報告，言語中充滿了對陳軫辯才與自信的極度讚賞。他承認陳軫大膽的宣言讓他啞口無言。"
+                    },
+                    verba: [
+                        { id_verbi: 'v15_1', terminus: '天下之辯士也', analysis_morphologicus: 'Predicado Nominal', analysis_morphologicus_en: 'Nominal Predicate', analysis_morphologicus_zh: '名詞謂語', significationes: { es: 'es un debatidor del mundo', en: 'is a debater of the world', zh: '是天下的辯士' } },
+                        { id_verbi: 'v15_2', terminus: '孰視寡人', analysis_morphologicus: 'Verbo + Objeto', analysis_morphologicus_en: 'Verb + Object', analysis_morphologicus_zh: '動賓結構', significationes: { es: 'me miró fijamente', en: 'looked intently at me', zh: '直視著我' } },
+                        { id_verbi: 'v15_3', terminus: '遂無奈何也', analysis_morphologicus: 'Adverbio + Verbo', analysis_morphologicus_en: 'Adverb + Verb', analysis_morphologicus_zh: '副詞 + 動詞', significationes: { es: 'entonces no tuve remedio', en: 'then I had no choice / couldn\'t do anything', zh: '竟然對他無可奈何' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o16',
+                    textus_originalis: "寡人因問曰：『子必之楚也，則儀之言果信矣！』",
+                    translationes: {
+                        en: "<strong>Translation:</strong> I then asked him, 'If you must go to Chu, then what Zhang Yi said must be true!'<br><br><strong>Analysis:</strong> The King recounts how he challenged Chen Zhen, using Zhang Yi's accusation as leverage, creating a dramatic moment in the conversation.",
+                        es: "<strong>Traducción:</strong> Entonces le pregunté: 'Si debes ir a Chu, ¡entonces lo que dijo Zhang Yi debe ser verdad!'<br><br><strong>Análisis:</strong> El Rey relata cómo desafió a Chen Zhen, usando la acusación de Zhang Yi como palanca, creando un momento dramático en la conversación.",
+                        zh: "<strong>翻譯:</strong> 寡人接著問他：『你一定要去楚國，那張儀的話果然是真的了！』<br><br><strong>分析:</strong> 秦王敘述了他當時如何以張儀的指控來質問陳軫，為這段對話營造了戲劇性的時刻。"
+                    },
+                    verba: [
+                        { id_verbi: 'v16_1', terminus: '因問曰', analysis_morphologicus: 'Adverbio + Verbo + Verbo', analysis_morphologicus_en: 'Adverb + Verb + Verb', analysis_morphologicus_zh: '副詞 + 動詞 + 動詞', significationes: { es: 'entonces preguntó', en: 'then asked', zh: '接著問' } },
+                        { id_verbi: 'v16_2', terminus: '儀之言果信矣', analysis_morphologicus: 'Sujeto + Adverbio + Predicado', analysis_morphologicus_en: 'Subject + Adverb + Predicate', analysis_morphologicus_zh: '主語 + 副詞 + 謂語', significationes: { es: 'las palabras de Yi son ciertamente creíbles', en: 'Yi\'s words are indeed credible', zh: '張儀的話果然是真的' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o17',
+                    textus_originalis: "軫曰：『非獨儀之言也，行道之人皆知之。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Zhen replied: 'It is not only what Zhang Yi says; every person walking on the road knows this.'<br><br><strong>Analysis:</strong> Instead of denying the appearance of guilt, Chen Zhen surprisingly agrees with it and exaggerates it, claiming that his 'guilt' is common knowledge. This is a rhetorical technique to disarm the accusation by accepting its premise.",
+                        es: "<strong>Traducción:</strong> Zhen respondió: 'No es solo lo que dice Zhang Yi; toda persona que camina por el camino lo sabe.'<br><br><strong>Análisis:</strong> En lugar de negar la apariencia de culpabilidad, Chen Zhen sorprendentemente está de acuerdo con ella y la exagera, afirmando que su 'culpabilidad' es de conocimiento común. Esta es una técnica retórica para desarmar la acusación aceptando su premisa.",
+                        zh: "<strong>翻譯:</strong> 陳軫說：『不只是張儀這麼說，路上的行人也都知道這件事。』<br><br><strong>分析:</strong> 陳軫非但沒有否認罪嫌，反而出人意料地承認並加以誇大，聲稱他的「罪行」是眾所周知的。這是一種透過接受對方前提來瓦解其指控的辯論技巧。"
+                    },
+                    verba: [
+                        { id_verbi: 'v17_1', terminus: '非獨', analysis_morphologicus: 'Negación + Adverbio', analysis_morphologicus_en: 'Negation + Adverb', analysis_morphologicus_zh: '否定 + 副詞', significationes: { es: 'no solo', en: 'not only', zh: '不只是' } },
+                        { id_verbi: 'v17_2', terminus: '行道之人皆知之', analysis_morphologicus: 'Sujeto + Adverbio + Verbo + Objeto', analysis_morphologicus_en: 'Subject + Adverb + Verb + Object', analysis_morphologicus_zh: '主語 + 副詞 + 動詞 + 賓語', significationes: { es: 'la gente que camina por el camino, todos lo saben', en: 'people walking on the road all know it', zh: '路上的行人都知道' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o18',
+                    textus_originalis: "昔者子胥忠其君，天下皆欲以為臣；孝己愛其親，天下皆欲以為子。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> In the past, Wu Zixu was loyal to his lord, and everyone in the world wanted him as their minister; Xiao Ji loved his parents, and everyone in the world wanted him as their son.<br><br><strong>Analysis:</strong> Chen Zhen uses two famous historical exemplars of loyalty. He argues that true loyalty (to a lord or parent) is a universally admired and desired quality.",
+                        es: "<strong>Traducción:</strong> En el pasado, Wu Zixu fue leal a su señor, y todos en el mundo lo querían como ministro; Xiao Ji amaba a sus padres, y todos en el mundo lo querían como hijo.<br><br><strong>Análisis:</strong> Chen Zhen utiliza dos famosos ejemplos históricos de lealtad. Argumenta que la verdadera lealtad (a un señor o a un padre) es una cualidad universalmente admirada y deseada.",
+                        zh: "<strong>翻譯:</strong> 從前伍子胥對他的君主忠誠，天下的人都想讓他做自己的臣子；孝己敬愛他的雙親，天下的人都想讓他做自己的兒子。<br><br><strong>分析:</strong> 陳軫引用了兩個歷史上著名的忠孝典範。他論證說，真正的忠誠（無論是對君主還是對父母）是一種普世景仰和渴求的美德。"
+                    },
+                    verba: [
+                        { id_verbi: 'v18_1', terminus: '子胥忠其君', analysis_morphologicus: 'Sujeto + Verbo + Objeto', analysis_morphologicus_en: 'Subject + Verb + Object', analysis_morphologicus_zh: '主謂賓結構', significationes: { es: 'Zixu fue leal a su señor', en: 'Zixu was loyal to his lord', zh: '伍子胥對君主忠誠' } },
+                        { id_verbi: 'v18_2', terminus: '孝己愛其親', analysis_morphologicus: 'Sujeto + Verbo + Objeto', analysis_morphologicus_en: 'Subject + Verb + Object', analysis_morphologicus_zh: '主謂賓結構', significationes: { es: 'Xiao Ji amaba a sus padres', en: 'Xiao Ji loved his parents', zh: '孝己敬愛雙親' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o19',
+                    textus_originalis: "故賣僕妾不出里巷而取者，良僕妾也；出婦嫁於鄉里者，善婦也。",
+                    translationes: {
+                        en: "<strong>Translation:</strong> Therefore, a male or female servant who is sold and finds a buyer without leaving their own neighborhood is a good servant; a divorced woman who remarries within her own village is a good woman.<br><br><strong>Analysis:</strong> He uses analogies from common life. People who are known locally for their good character are quickly taken in by others in the same community. The implication is that a good reputation is valuable.",
+                        es: "<strong>Traducción:</strong> Por lo tanto, un siervo o sierva que es vendido y encuentra un comprador sin salir de su propio vecindario es un buen siervo; una mujer divorciada que se vuelve a casar en su propia aldea es una buena mujer.<br><br><strong>Análisis:</strong> Utiliza analogías de la vida común. Las personas que son conocidas localmente por su buen carácter son rápidamente acogidas por otros en la misma comunidad. La implicación es que una buena reputación es valiosa.",
+                        zh: "<strong>翻譯:</strong> 所以，一個僕妾如果在家鄉還沒出里巷就被人買去，那必定是好的僕妾；一個被休的婦女如果還能嫁給同鄉的人，那必定是賢淑的婦女。<br><br><strong>分析:</strong> 他使用日常生活的類比。在當地以品行端正聞名的人，很快就會被同一個社群的其他人接納。言下之意是，良好的聲譽是非常寶貴的。"
+                    },
+                    verba: [
+                        { id_verbi: 'v19_1', terminus: '良僕妾也', analysis_morphologicus: 'Predicado Nominal', analysis_morphologicus_en: 'Nominal Predicate', analysis_morphologicus_zh: '名詞謂語', significationes: { es: 'es un buen sirviente', en: 'is a good servant', zh: '是好的僕妾' } },
+                        { id_verbi: 'v19_2', terminus: '善婦也', analysis_morphologicus: 'Predicado Nominal', analysis_morphologicus_en: 'Nominal Predicate', analysis_morphologicus_zh: '名詞謂語', significationes: { es: 'es una buena mujer', en: 'is a good woman', zh: '是賢淑的婦女' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o20',
+                    textus_originalis: "臣不忠於王，楚何以軫為？忠尚見棄，軫不之楚，而何之乎？』",
+                    translationes: {
+                        en: "<strong>Translation:</strong> If I am not loyal to you, Your Majesty, what use would Chu have for me? But if I, being loyal, am still cast aside, if I do not go to Chu, where else can I go?'<br><br><strong>Analysis:</strong> This is the brilliant climax of his argument. He poses a dilemma: 1) If he were truly disloyal, Chu would not want him (as the parable showed). 2) If he is loyal but is being fired anyway, going to Chu is the only way to test and prove that loyalty. When Chu inevitably rejects him, his loyalty to Qin will be demonstrated for all to see. He traps the king: to believe Chen Zhen is a spy is to believe the wise King of Chu would hire a known traitor, which is an insult to the King of Chu's intelligence. To believe he is loyal means you cannot fire him.",
+                        es: "<strong>Traducción:</strong> Si no soy leal a usted, Su Majestad, ¿de qué le serviría yo a Chu? Pero si yo, siendo leal, soy aun así desechado, si no voy a Chu, ¿a dónde más puedo ir?'<br><br><strong>Análisis:</strong> Este es el brillante clímax de su argumento. Plantea un dilema: 1) Si fuera realmente desleal, Chu no lo querría (como mostró la parábola). 2) Si es leal pero de todos modos lo despiden, ir a Chu es la única manera de probar esa lealtad. Cuando Chu inevitablemente lo rechace, su lealtad a Qin quedará demostrada a la vista de todos. Atrapa al rey: creer que Chen Zhen es un espía es creer que el sabio Rey de Chu contrataría a un traidor conocido, lo cual es un insulto a la inteligencia del Rey de Chu. Creer que es leal significa que no puedes despedirlo.",
+                        zh: "<strong>翻譯:</strong> 『如果我對大王不忠，楚國要我陳軫有什麼用呢？但如果我這麼忠誠還被拋棄，我不去楚國，又能去哪裡呢？』<br><br><strong>分析:</strong> 這是他論證的精彩高潮。他提出了一個兩難困境：1) 如果他真的不忠，楚國（如寓言所示）不會要他。2) 如果他是忠誠的卻仍被解僱，去楚國是考驗和證明這份忠誠的唯一途徑。當楚國不可避免地拒絕他時，他對秦國的忠誠將昭然若揭。他讓秦王陷入了困境：相信陳軫是間諜，就等於相信英明的楚王會雇用一個眾所周知的叛徒，這是對楚王智商的侮辱；而相信陳軫是忠誠的，就不能解僱他。"
+                    },
+                    verba: [
+                        { id_verbi: 'v20_1', terminus: '楚何以軫為', analysis_morphologicus: 'Pregunta retórica', analysis_morphologicus_en: 'Rhetorical question', analysis_morphologicus_zh: '反問句', significationes: { es: '¿qué haría Chu con Zhen?', en: 'what would Chu do with Zhen?', zh: '楚國要我陳軫有什麼用？' } },
+                        { id_verbi: 'v20_2', terminus: '忠尚見棄', analysis_morphologicus: 'Cláusula (Voz pasiva)', analysis_morphologicus_en: 'Clause (Passive voice)', analysis_morphologicus_zh: '被動句', significationes: { es: 'siendo leal, aún así ser abandonado', en: 'being loyal, still being cast aside', zh: '忠誠尚且被拋棄' } },
+                        { id_verbi: 'v20_3', terminus: '不之楚，而何之乎', analysis_morphologicus: 'Pregunta retórica', analysis_morphologicus_en: 'Rhetorical question', analysis_morphologicus_zh: '反問句', significationes: { es: 'si no voy a Chu, ¿a dónde ir?', en: 'if not going to Chu, then where to go?', zh: '不去楚國，又能去哪裡呢？' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o21',
+                    textus_originalis: "王以為然，遂善待之。」",
+                    translationes: {
+                        en: "<strong>Translation:</strong> The King thought this was so, and consequently treated him well.'<br><br><strong>Analysis:</strong> The story concludes with the King explaining to Zhang Yi that he was completely won over by Chen Zhen's logic. Instead of being expelled, Chen Zhen secured his position at court through his masterful rhetoric, completely outmaneuvering his rival.",
+                        es: "<strong>Traducción:</strong> El Rey pensó que así era, y en consecuencia lo trató bien.'<br><br><strong>Análisis:</strong> La historia concluye con el Rey explicando a Zhang Yi que fue completamente convencido por la lógica de Chen Zhen. En lugar de ser expulsado, Chen Zhen aseguró su posición en la corte a través de su magistral retórica, superando por completo a su rival.",
+                        zh: "<strong>翻譯:</strong> 「秦王認為他說得對，於是就善待他。」<br><br><strong>分析:</strong> 故事的結尾，秦王向張儀解釋，他完全被陳軫的邏輯所折服。陳軫不僅沒有被驅逐，反而憑藉其高超的辯才鞏固了自己在朝中的地位，徹底地智取了他的對手。"
+                    },
+                    verba: [
+                        { id_verbi: 'v21_1', terminus: '王以為然', analysis_morphologicus: 'Sujeto + Verbo + Predicado', analysis_morphologicus_en: 'Subject + Verb + Predicate', analysis_morphologicus_zh: '主謂結構', significationes: { es: 'el Rey lo consideró así', en: 'the King thought it so', zh: '秦王認為他說得對' } },
+                        { id_verbi: 'v21_2', terminus: '遂善待之', analysis_morphologicus: 'Adverbio + Verbo + Objeto', analysis_morphologicus_en: 'Adverb + Verb + Object', analysis_morphologicus_zh: '副詞 + 動詞 + 賓語', significationes: { es: 'en consecuencia lo trató bien', en: 'consequently treated him well', zh: '於是就善待他' } }
+                    ]
+                }
+            ];
+        }
+
+        // --- INICIALIZACIÓN ---
+        initialRender();
+        
+    });
+    </script>
+</body>
+</html>
